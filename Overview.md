@@ -6,5 +6,5 @@
 - created a custom-built Logic App with MS Sentinel to isolate the device when the incident is triggered
 - created an automation rule to run this playbook (logic app)
 - created a virtual machine and onboarded it to MS Defender for Endpoint 
-- triggered the incident by connected to the custom network indicator IP on the VM
+- triggered the incident by connecting to the custom network indicator IP on the VM
 - checked if the automatic isolation happened
